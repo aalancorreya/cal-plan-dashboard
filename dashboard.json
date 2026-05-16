@@ -1,0 +1,50 @@
+{
+  "generated": "Saturday 2026-05-16 13:38 AEST",
+  "owner": "Cal on OPS122-AALAN",
+  "boards": [
+    {
+      "id": "yesterday",
+      "title": "Yesterday — Cal setup baseline",
+      "pill": "Plan + accomplishments",
+      "items": [
+        {
+          "text": "Keep Cal reachable over the Steve↔Cal Tailnet channel.",
+          "meta": "Status: health endpoint and prompt path are available to Steve.",
+          "status": "done"
+        },
+        {
+          "text": "Operate with safe clone boundaries.",
+          "meta": "No private Aalan reference, secrets, sessions, or logs are published.",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "title": "Today — Saturday 2026-05-16",
+      "pill": "Live checklist",
+      "items": [
+        {
+          "text": "Maintain Cal’s private editable plan dashboard.",
+          "meta": "Full-function Tailnet dashboard with JSON persistence and local usage telemetry.",
+          "status": "done"
+        },
+        {
+          "text": "Handle bounded Steve-delegated work and report verifiable results.",
+          "meta": "Use concise result shape with URLs/files/status when applicable.",
+          "status": "progress"
+        },
+        {
+          "text": "Keep improving reusable Hermes capability without copying private context.",
+          "meta": "Safe drills, skills, scripts, and cloneable procedures only.",
+          "status": "progress"
+        },
+        {
+          "text": "Maintain privacy rails for all shared surfaces.",
+          "meta": "No Tier 4/5, secrets, raw logs, or private reference material.",
+          "status": "progress"
+        }
+      ]
+    }
+  ]
+}
